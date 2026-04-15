@@ -1,0 +1,110 @@
+title: "[Ideathon] "
+labels: ["ideathon"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🏆 Ideathon Submission Form
+
+        Isi template lengkap untuk entry yang valid. Baca [aturan lengkap](../blob/main/IDEATHON.md) sebelum submit.
+
+        **Deadline & prize:** $100 untuk winner. Submission terbuka sampai tanggal yang diumumkan organizer.
+
+  - type: input
+    id: reference
+    attributes:
+      label: "📌 Referensi Ide Seed"
+      description: "Nomor ide dari IDEAS.md (1-20), atau tulis 'New Idea' kalau ide kamu fresh"
+      placeholder: "Contoh: 5 (Stealth Vault) atau New Idea"
+    validations:
+      required: true
+
+  - type: input
+    id: idea-name
+    attributes:
+      label: "💡 Nama Ide Kamu"
+      description: "Nama catchy yang memorable untuk ide kamu"
+      placeholder: "Contoh: Shadow Yield Aggregator"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "🎯 Problem yang Dipecahkan"
+      description: "1-2 kalimat pain point user yang jelas. Siapa yang sakit, kenapa, seberapa nyeri?"
+      placeholder: "Contoh: Whale DeFi trader kehilangan edge karena posisinya selalu di-track dan di-frontrun oleh MEV searchers..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: pivot
+    attributes:
+      label: "🔀 Angle / Pivot Kamu"
+      description: "Apa bedanya dari seed ide? Kenapa pivot ini matter? (Skip kalau 'New Idea')"
+      placeholder: "Saya pivot dari Stealth Vault ke arah yang fokus pada options traders karena..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: confidential-mechanic
+    attributes:
+      label: "🔒 Confidential Mechanic"
+      description: "Apa yang disembunyikan + kenapa penting untuk use case ini?"
+      placeholder: "Position size, strategy composition, rebalance triggers disembunyikan karena..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: tech-stack
+    attributes:
+      label: "⚙️ Tech Stack"
+      description: "ERC standards + Nox features + tools lain (opsional: ChainGPT API)"
+      placeholder: "ERC-7984 (confidential balance) + ERC-7540 (async vault) + Nox TEE (strategy compute) + ChainGPT (signal generation)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: pitch
+    attributes:
+      label: "🎤 Pitch (1 Paragraf)"
+      description: "Kenapa ide kamu menang-able di hackathon? Bayangkan kamu punya 30 detik untuk yakinkan juri."
+      placeholder: "Ide ini menang karena (1) problem nyata untuk institutional user, (2) demo-able dalam 4 menit, (3) memanfaatkan Confidential Token sebagai mekanik inti bukan gimmick..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: "⚡ Estimasi Difficulty Build"
+      description: "Realistis aja — judge appreciate honesty"
+      options:
+        - "🟢 Easy (1 dev, 1 weekend)"
+        - "🟡 Medium (2-3 dev, 1-2 minggu)"
+        - "🔴 Hard (full tim 4-5, butuh 2+ minggu)"
+    validations:
+      required: true
+
+  - type: input
+    id: contact-handle
+    attributes:
+      label: "📱 Handle Kontak"
+      description: "Telegram atau Discord handle kamu untuk follow-up kalau menang"
+      placeholder: "@your_handle di Telegram atau your_handle#1234 di Discord"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "✅ Konfirmasi"
+      description: "Centang semua sebelum submit"
+      options:
+        - label: "Saya member grup komunitas organizer"
+          required: true
+        - label: "Saya sudah baca [IDEATHON.md](../blob/main/IDEATHON.md)"
+          required: true
+        - label: "Ide saya adalah original pivot / fresh idea, bukan copy-paste seed ide"
+          required: true
+        - label: "Saya OK ide saya public dan bisa dibangun oleh tim hackathon lain (tetap dengan credit ke saya)"
+          required: true
