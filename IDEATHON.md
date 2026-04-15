@@ -30,8 +30,9 @@ Mini kompetisi ide untuk seed tim-tim yang ikut [iExec Vibe Coding Challenge](ht
 ## 📝 Cara Submit
 
 1. Buka tab **[Discussions](../../discussions)**
-2. Klik **New discussion** → pilih kategori **🏆 Ideathon Submissions**
-3. Template akan otomatis load. Isi semua field:
+2. Klik **New discussion** → pilih kategori **💡 Ideas** (atau "🏆 Ideathon Submissions" setelah organizer rename)
+3. Pilih template **"Ideathon Submission"** dari dropdown
+4. Template akan otomatis load. Isi semua field:
    - Referensi ide seed (1-20) atau "New Idea"
    - Nama ide kamu
    - Problem yang dipecahkan
@@ -40,9 +41,9 @@ Mini kompetisi ide untuk seed tim-tim yang ikut [iExec Vibe Coding Challenge](ht
    - Tech stack (ERC standards + Nox features)
    - Pitch 1 paragraf
    - Handle kontak
-4. Klik **Start discussion**
+5. Klik **Start discussion**
 
-📎 **Shortcut:** [Submit langsung lewat template →](../../discussions/new?category=ideathon-submissions)
+📎 **Shortcut:** [Submit langsung →](../../discussions/new?category=ideas)
 
 ---
 

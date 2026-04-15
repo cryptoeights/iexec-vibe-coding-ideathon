@@ -14,7 +14,9 @@ Repo ini punya 2 fungsi:
 Submit ide kamu (original atau pivot dari 20 seed) via Discussions tab. Pemenang dapat **$100** dan ide-nya di-feature untuk dipilih tim hackathon.
 
 📖 [Baca aturan lengkap →](./IDEATHON.md)
-📝 [Submit ide kamu →](../../discussions/new?category=ideathon-submissions)
+📝 [Submit ide kamu →](../../discussions/new?category=ideas)
+
+> **Organizer note:** Rename kategori "Ideas" menjadi "🏆 Ideathon Submissions" lewat **Settings → Features → Discussions → Categories → ✏️** (10 detik click). Setelah rename, slug kategori otomatis berubah dan semua submission baru akan masuk ke kategori baru.
 
 ## 📅 Hackathon Info
 
